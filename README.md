@@ -1,2 +1,2 @@
-# MercyN_HRbusinesspartner
+# MercyNHRbusinesspartner
 Personal Website
