@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<!-- saved from url=(0078)file:///C:/Users/Godgive%20Computer%20LTD/Downloads/mercy_portfolio%20(1).html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mercy Ndubuisi | HR Consultant &amp; People Systems Strategist</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: #fafafa;
+            color: #2d2d2d;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .gradient-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            background: 
+                radial-gradient(ellipse at top right, rgba(217, 83, 35, 0.06) 0%, transparent 50%),
+                radial-gradient(ellipse at bottom left, rgba(186, 186, 186, 0.08) 0%, transparent 50%);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        header {
+            padding: 1.5rem 0;
+            position: sticky;
+            top: 0;
+            backdrop-filter: blur(20px);
+            background: rgba(250, 250, 250, 0.95);
+            z-index: 100;
+            border-bottom: 1px solid rgba(217, 83, 35, 0.1);
+            box-shadow: 0 4px 20px rgba(217, 83, 35, 0.05);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #D95323;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: #666;
+            text-decoration: none;
+            transition: color 0.3s;
+            font-weight: 500;
+            position: relative;
+        }
+
+        .nav-links a:hover {
+            color: #D95323;
+        }
+
+        .hero {
+            padding: 8rem 0 6rem;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 1.5rem;
+            color: #2d2d2d;
+            line-height: 1.2;
+            max-width: 1000px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero h1 span {
+            background: linear-gradient(135deg, #D95323 0%, #BABABA 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero-subtitle {
+            font-size: 1.3rem;
+            color: #666;
+            margin-bottom: 1.5rem;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.7;
+        }
+
+        .hero-description {
+            font-size: 1.1rem;
+            color: #888;
+            margin-bottom: 3rem;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 1rem 2.5rem;
+            border-radius: 12px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #D95323 0%, #c94a1f 100%);
+            color: white;
+            box-shadow: 0 10px 30px rgba(217, 83, 35, 0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(217, 83, 35, 0.4);
+        }
+
+        .btn-secondary {
+            background: white;
+            color: #D95323;
+            border: 2px solid #D95323;
+            box-shadow: 0 4px 15px rgba(217, 83, 35, 0.1);
+        }
+
+        .btn-secondary:hover {
+            background: #fff5f2;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(217, 83, 35, 0.2);
+        }
+
+        .section {
+            padding: 6rem 0;
+        }
+
+        .section-label {
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            font-weight: 700;
+            color: #D95323;
+            letter-spacing: 1.5px;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 1rem;
+            color: #2d2d2d;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 4rem;
+            font-size: 1.1rem;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.8;
+        }
+
+        .about-content {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 3rem;
+            border-radius: 20px;
+            border: 1px solid rgba(217, 83, 35, 0.1);
+            box-shadow: 0 4px 20px rgba(217, 83, 35, 0.05);
+        }
+
+        .about-content p {
+            color: #666;
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+            font-size: 1.05rem;
+        }
+
+        .belief-box {
+            background: linear-gradient(135deg, rgba(217, 83, 35, 0.05), rgba(186, 186, 186, 0.05));
+            padding: 2rem;
+            border-radius: 15px;
+            border-left: 4px solid #D95323;
+            margin: 2rem 0;
+        }
+
+        .belief-box strong {
+            color: #2d2d2d;
+            display: block;
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+        }
+
+        .belief-box ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .belief-box li {
+            padding-left: 1.5rem;
+            position: relative;
+            color: #666;
+            margin-bottom: 0.5rem;
+        }
+
+        .belief-box li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #D95323;
+            font-weight: bold;
+        }
+
+        .approach-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .approach-card {
+            background: white;
+            border: 1px solid rgba(217, 83, 35, 0.1);
+            border-radius: 15px;
+            padding: 2rem;
+            text-align: center;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(217, 83, 35, 0.05);
+        }
+
+        .approach-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(217, 83, 35, 0.15);
+        }
+
+        .approach-card h3 {
+            color: #D95323;
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .approach-card p {
+            color: #666;
+            line-height: 1.7;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .service-card {
+            background: white;
+            border: 1px solid rgba(217, 83, 35, 0.1);
+            border-radius: 20px;
+            padding: 2.5rem;
+            transition: all 0.3s;
+            box-shadow: 0 4px 20px rgba(217, 83, 35, 0.05);
+        }
+
+        .service-card:hover {
+            transform: translateY(-8px);
+            border-color: rgba(217, 83, 35, 0.3);
+            box-shadow: 0 20px 50px rgba(217, 83, 35, 0.15);
+        }
+
+        .service-number {
+            display: inline-block;
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, #D95323, #BABABA);
+            color: white;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        .service-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+            color: #2d2d2d;
+        }
+
+        .service-card p {
+            color: #666;
+            line-height: 1.7;
+        }
+
+        .clients-list {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 3rem;
+            border-radius: 20px;
+            border: 1px solid rgba(217, 83, 35, 0.1);
+            box-shadow: 0 4px 20px rgba(217, 83, 35, 0.05);
+        }
+
+        .clients-list ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .clients-list li {
+            padding: 1rem 0 1rem 2.5rem;
+            position: relative;
+            color: #666;
+            border-bottom: 1px solid rgba(217, 83, 35, 0.1);
+            font-size: 1.05rem;
+        }
+
+        .clients-list li:last-child {
+            border-bottom: none;
+        }
+
+        .clients-list li::before {
+            content: '→';
+            position: absolute;
+            left: 0;
+            color: #D95323;
+            font-weight: bold;
+            font-size: 1.3rem;
+        }
+
+        .why-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .why-card {
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+            border: 1px solid rgba(217, 83, 35, 0.1);
+            box-shadow: 0 4px 15px rgba(217, 83, 35, 0.05);
+            transition: all 0.3s;
+        }
+
+        .why-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(217, 83, 35, 0.15);
+        }
+
+        .why-card::before {
+            content: '✓';
+            display: block;
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, #D95323, #BABABA);
+            color: white;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+
+        .why-card p {
+            color: #666;
+            line-height: 1.7;
+        }
+
+        .results-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .result-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+            border: 1px solid rgba(217, 83, 35, 0.1);
+            box-shadow: 0 4px 15px rgba(217, 83, 35, 0.05);
+            transition: all 0.3s;
+        }
+
+        .result-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(217, 83, 35, 0.15);
+        }
+
+        .result-icon {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .result-card p {
+            color: #666;
+            font-weight: 500;
+        }
+
+        .video-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .video-wrapper {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(217, 83, 35, 0.15);
+            background: #000;
+        }
+
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border-radius: 20px;
+        }
+
+        .video-caption {
+            text-align: center;
+            color: #666;
+            margin-top: 1.5rem;
+            font-size: 1.05rem;
+            font-style: italic;
+        }
+
+        .contact-section {
+            text-align: center;
+            padding: 5rem 3rem;
+            background: linear-gradient(135deg, rgba(217, 83, 35, 0.05), rgba(186, 186, 186, 0.05));
+            margin-top: 4rem;
+            border-radius: 30px;
+            border: 1px solid rgba(217, 83, 35, 0.1);
+            box-shadow: 0 10px 40px rgba(217, 83, 35, 0.1);
+        }
+
+        .focus-box {
+            max-width: 700px;
+            margin: 3rem auto 0;
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            border-left: 4px solid #D95323;
+            box-shadow: 0 4px 15px rgba(217, 83, 35, 0.05);
+        }
+
+        .focus-box p {
+            color: #666;
+            margin-bottom: 1rem;
+            line-height: 1.7;
+        }
+
+        .focus-box ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .focus-box li {
+            padding-left: 1.5rem;
+            position: relative;
+            color: #666;
+            margin-bottom: 0.5rem;
+        }
+
+        .focus-box li::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            color: #D95323;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 3rem 0;
+            color: #999;
+            border-top: 1px solid rgba(217, 83, 35, 0.1);
+            margin-top: 4rem;
+        }
+
+        footer p {
+            margin-bottom: 0.5rem;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+
+            .hero-subtitle {
+                font-size: 1.1rem;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .about-content,
+            .clients-list {
+                padding: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="gradient-bg"></div>
+
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">Mercy Ndubuisi</div>
+                <ul class="nav-links">
+                    <li><a href="file:///C:/Users/Godgive%20Computer%20LTD/Downloads/mercy_portfolio%20(1).html#about">About Me</a></li>
+                    <li><a href="file:///C:/Users/Godgive%20Computer%20LTD/Downloads/mercy_portfolio%20(1).html#approach">My Approach</a></li>
+                    <li><a href="file:///C:/Users/Godgive%20Computer%20LTD/Downloads/mercy_portfolio%20(1).html#services">What I Do</a></li>
+                    <li><a href="file:///C:/Users/Godgive%20Computer%20LTD/Downloads/mercy_portfolio%20(1).html#clients">Who I Work With</a></li>
+                    <li><a href="file:///C:/Users/Godgive%20Computer%20LTD/Downloads/mercy_portfolio%20(1).html#contact">Work With Me</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>Building People Systems That Help Businesses <span>Grow—Not Just Hire</span></h1>
+                <p class="hero-subtitle">I help founders and CEOs design clear structures, scalable HR systems, and accountable teams so their businesses can grow with confidence.</p>
+                <p class="hero-description">From early-stage companies to growing organizations, I turn HR into a business advantage, not an afterthought.</p>
+                <div class="cta-buttons">
+                    <a href="file:///C:/Users/Godgive%20Computer%20LTD/Downloads/mercy_portfolio%20(1).html#contact" class="btn btn-primary">Work With Me →</a>
+                    <a href="file:///C:/Users/Godgive%20Computer%20LTD/Downloads/mercy_portfolio%20(1).html#approach" class="btn btn-secondary">See My Approach</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section-label">About Me</div>
+                <h2 class="section-title">I'm Mercy Ndubuisi—HR Consultant &amp; People Systems Strategist</h2>
+                
+                <div class="about-content">
+                    <p>My HR consulting journey began in the real estate sector, working with companies like <strong>Hared Properties</strong>, where I saw firsthand how fast-growing businesses struggle when people systems don't keep up with ambition.</p>
+                    
+                    <p>Since then, I've partnered with organizations across industries—including <strong>Elite Concept Homes &amp; Construction Ltd</strong>, <strong>Popville</strong>, and now <strong>Growthill</strong>—helping them move from chaos to clarity by building structured, scalable HR foundations.</p>
+                    
+                    <div class="belief-box">
+                        <strong>I don't believe HR should be about paperwork and policies alone. I believe HR should:</strong>
+                        <ul>
+                            <li>Support leadership vision</li>
+                            <li>Enable team performance</li>
+                            <li>Create clarity, accountability, and growth</li>
+                        </ul>
+                    </div>
+                    
+                    <p>That belief guides everything I do.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="approach" class="section" style="background: linear-gradient(180deg, transparent, rgba(217, 83, 35, 0.02), transparent);">
+            <div class="container">
+                <div class="section-label">My Approach</div>
+                <h2 class="section-title">HR That Aligns With Business Growth</h2>
+                <p class="section-subtitle">I work closely with founders and leadership teams to design HR systems that are simple, practical, and scalable.</p>
+                
+                <div class="approach-grid">
+                    <div class="approach-card">
+                        <h3>Simple</h3>
+                        <p>Easy to understand and use</p>
+                    </div>
+                    <div class="approach-card">
+                        <h3>Practical</h3>
+                        <p>Built for real business challenges</p>
+                    </div>
+                    <div class="approach-card">
+                        <h3>Scalable</h3>
+                        <p>Able to grow as the company grows</p>
+                    </div>
+                </div>
+
+                <div class="focus-box">
+                    <p>My work focuses on <strong>alignment</strong>—between leadership goals, team structure, and daily operations—so everyone knows:</p>
+                    <ul>
+                        <li>Who does what</li>
+                        <li>How success is measured</li>
+                        <li>How the business moves forward</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="section">
+            <div class="container">
+                <div class="section-label">What I Help With</div>
+                <h2 class="section-title">People &amp; HR Systems That Actually Work</h2>
+                <p class="section-subtitle">I support businesses with:</p>
+                
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-number">1</div>
+                        <h3>Organizational Structure &amp; Role Clarity</h3>
+                        <p>Clear reporting lines, defined roles, and accountability frameworks that eliminate confusion.</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-number">2</div>
+                        <h3>Recruitment &amp; Onboarding Systems</h3>
+                        <p>From hiring the right people to structured onboarding that helps new hires perform faster.</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-number">3</div>
+                        <h3>HR Policies &amp; Employee Handbooks</h3>
+                        <p>Practical policies that protect the business while supporting a healthy workplace culture.</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-number">4</div>
+                        <h3>Performance Management &amp; KPIs</h3>
+                        <p>Simple performance systems that help leaders track progress and manage teams effectively.</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-number">5</div>
+                        <h3>Training &amp; Development Frameworks</h3>
+                        <p>Foundational training systems that build competence, confidence, and leadership capacity.</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-number">6</div>
+                        <h3>Payroll, Documentation &amp; HR Operations</h3>
+                        <p>Clean, compliant HR records, payroll structures, and reporting templates.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="clients" class="section">
+            <div class="container">
+                <div class="section-label">Who I Work With</div>
+                <h2 class="section-title">Founders, CEOs &amp; Growing Teams</h2>
+                <p class="section-subtitle">I typically work with:</p>
+                
+                <div class="clients-list">
+                    <ul>
+                        <li>Startups and growing businesses</li>
+                        <li>Real estate and service-based companies</li>
+                        <li>CEOs who want visibility, structure, and control over their teams</li>
+                        <li>Organizations ready to move from informal systems to professional operations</li>
+                    </ul>
+                    <p style="margin-top: 2rem; color: #666; font-style: italic;">If your business is growing but your internal structure feels messy, I can help.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" style="background: linear-gradient(180deg, transparent, rgba(217, 83, 35, 0.02), transparent);">
+            <div class="container">
+                <div class="section-label">Why Clients Work With Me</div>
+                <h2 class="section-title">Because I Understand Both People and Business</h2>
+                <p class="section-subtitle">Clients choose to work with me because I:</p>
+                
+                <div class="why-cards">
+                    <div class="why-card">
+                        <p>Speak the language of founders and leadership, not just HR</p>
+                    </div>
+                    <div class="why-card">
+                        <p>Focus on implementation, not theory</p>
+                    </div>
+                    <div class="why-card">
+                        <p>Build systems that fit the company's current stage and future goals</p>
+                    </div>
+                    <div class="why-card">
+                        <p>Stay practical, clear, and results-driven</p>
+                    </div>
+                </div>
+
+                <p style="text-align: center; margin-top: 3rem; color: #666; font-size: 1.1rem; max-width: 700px; margin-left: auto; margin-right: auto;">I don't just tell you what HR should look like—I help you build it, use it, and sustain it.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section-label">Results I Aim For</div>
+                <h2 class="section-title">By Working Together, My Clients Achieve:</h2>
+                
+                <div class="results-grid">
+                    <div class="result-card">
+                        <div class="result-icon">📋</div>
+                        <p>Clear organizational structure</p>
+                    </div>
+                    <div class="result-card">
+                        <div class="result-icon">✅</div>
+                        <p>Improved team accountability</p>
+                    </div>
+                    <div class="result-card">
+                        <div class="result-icon">🎯</div>
+                        <p>Better hiring decisions</p>
+                    </div>
+                    <div class="result-card">
+                        <div class="result-icon">👁️</div>
+                        <p>Stronger leadership visibility</p>
+                    </div>
+                    <div class="result-card">
+                        <div class="result-icon">📈</div>
+                        <p>HR systems that support growth instead of slowing it down</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonial" class="section" style="background: linear-gradient(180deg, transparent, rgba(217, 83, 35, 0.02), transparent);">
+            <div class="container">
+                <div class="section-label">See Me In Action</div>
+                <h2 class="section-title">Training &amp; Development Work</h2>
+                <p class="section-subtitle">Watch a real training session where I helped a team build key competencies and leadership skills.</p>
+                
+                <div class="video-container">
+                    <div class="video-wrapper">
+                        <iframe src="./Index_files/ua_JwqVzIsE.html" title="Mercy Ndubuisi Training Session" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="">
+                        </iframe>
+                    </div>
+                    <p class="video-caption">A glimpse into how I deliver practical, engaging training that drives real performance improvement.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="contact-section">
+                    <div class="section-label">Work With Me</div>
+                    <h2 class="section-title">Let's Build the Right Foundation for Your Growth</h2>
+                    <p class="section-subtitle">If you're ready to stop guessing and start running your business with clarity and structure, I'd love to work with you.</p>
+                    <div class="cta-buttons">
+                        <a href="mailto:mercy@example.com" class="btn btn-primary">📩 Book a Consultation</a>
+                        <a href="mailto:mercy@example.com?subject=Proposal%20Request" class="btn btn-secondary">📄 Request a Proposal</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p style="font-size: 1rem; color: #666; line-height: 1.8; max-width: 800px; margin: 0 auto 1.5rem;">
+                <strong>Mercy Ndubuisi</strong> is an HR Consultant and People Systems Strategist who helps growing businesses build structured, scalable HR systems aligned with leadership goals. Her work spans real estate, service-based organizations, and growth-stage companies.
+            </p>
+            <p>© 2025 Mercy Ndubuisi. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body></html>
